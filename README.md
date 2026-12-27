@@ -74,4 +74,4 @@ Prepared from public information only for educational and portfolio purposes. It
 ## Author
 
 **Lewis Redmond**, BSc Economics, University of Bath
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+[LinkedIn](https://www.linkedin.com/in/lewis-redmond1/)
