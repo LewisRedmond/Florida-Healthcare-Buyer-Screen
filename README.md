@@ -2,7 +2,7 @@
  
 A sell-side buyer screen that identifies and ranks five European strategic acquirers for a hypothetical Florida healthcare business, built entirely from public sources.
  
-**[Read the full buyer screen (PDF)](report/Lewis_Redmond_Buyer_Screen_20-12-2026.pdf)**
+**[Read the full buyer screen (PDF)](report/Lewis Redmond Buyer Screen 20-12-2026.pdf)**
  
 ---
  
