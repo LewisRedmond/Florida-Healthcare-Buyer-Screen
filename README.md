@@ -26,7 +26,7 @@ Each buyer is assessed on its recent US acquisitions, deal sizes, stated strateg
  
 **Summary:** Amplifon and Demant are the strongest fits. Coloplast is a credible buyer for a direct-to-consumer supplier. Sonova (deal size too large) and Getinge (hospital-focused) are unlikely buyers.
  
-The full table, with deal sizes, buyer rationale, target descriptions and a source for every row, is in the [report](report/Lewis_Redmond_Buyer_Screen_20-12-2026.pdf). The same data is in [`data/buyer_screen.csv`](data/buyer_screen.csv).
+The full table, with deal sizes, buyer rationale, target descriptions and a source for every row, is in the [report]([report/Lewis_Redmond_Buyer_Screen_20-12-2026.pdf](https://github.com/LewisRedmond/Florida-Healthcare-Buyer-Screen/blob/main/report/Lewis%20Redmond%20Buyer%20Screen%2020-12-2026.pdf)).
  
 ## Method
  
