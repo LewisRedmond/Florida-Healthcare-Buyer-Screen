@@ -37,7 +37,7 @@ The full table, with deal sizes, buyer rationale, target descriptions and a sour
 5. **Assess fit on five criteria:** deal size, geography, capability, recency and stated strategy.
 6. **Check figures against more than one source,** preferring the buyer's own announcement.
 
-More detail is in [METHODOLOGY.md](https://github.com/LewisRedmond/Florida-Healthcare-Buyer-Screen/blob/main/METHODOLOGY).
+More detail is in [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Repository structure
 
@@ -49,8 +49,7 @@ florida-healthcare-buyer-screen/
 ├── data/
 │   └── buyer_screen.csv  The buyer screen as structured data
 └── report/
-    ├── Lewis_Redmond_Buyer_Screen_20-12-2026.pdf
-    └── Lewis_Redmond_Buyer_Screen_20-12-2026.docx
+    └── Lewis_Redmond_Buyer_Screen_20-12-2026.pdf
 ```
 
 ## Skills demonstrated
